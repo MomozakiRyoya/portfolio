@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI導入・業務改善支援 ポートフォリオ</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', sans-serif;
+            line-height: 1.8;
+            color: #333;
+            background: #fafafa;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header */
+        header {
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.2rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+            letter-spacing: 0.05em;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* Section */
+        section {
+            padding: 60px 0;
+        }
+
+        .section-title {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #1a1a2e;
+            margin-bottom: 40px;
+            padding-bottom: 15px;
+            border-bottom: 3px solid #4a90a4;
+            display: inline-block;
+        }
+
+        .section-number {
+            color: #4a90a4;
+            margin-right: 10px;
+        }
+
+        /* Service Card */
+        .service-grid {
+            display: grid;
+            gap: 30px;
+        }
+
+        .service-card {
+            background: white;
+            border-radius: 12px;
+            padding: 35px;
+            box-shadow: 0 2px 15px rgba(0,0,0,0.06);
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .service-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+        }
+
+        .service-card h3 {
+            font-size: 1.2rem;
+            color: #1a1a2e;
+            margin-bottom: 20px;
+            padding-left: 15px;
+            border-left: 4px solid #4a90a4;
+        }
+
+        .service-card ul {
+            list-style: none;
+        }
+
+        .service-card li {
+            padding: 10px 0;
+            padding-left: 25px;
+            position: relative;
+            color: #555;
+            font-size: 0.95rem;
+        }
+
+        .service-card li::before {
+            content: "";
+            position: absolute;
+            left: 0;
+            top: 18px;
+            width: 8px;
+            height: 8px;
+            background: #4a90a4;
+            border-radius: 50%;
+        }
+
+        /* Highlight */
+        .highlight {
+            background: #e8f4f8;
+            padding: 3px 8px;
+            border-radius: 4px;
+            font-weight: 600;
+            color: #2a7a8c;
+        }
+
+        /* Divider */
+        .divider {
+            height: 1px;
+            background: linear-gradient(to right, transparent, #ddd, transparent);
+            margin: 20px 0;
+        }
+
+        /* Footer */
+        footer {
+            background: #1a1a2e;
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        footer p {
+            opacity: 0.8;
+            font-size: 0.9rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            header {
+                padding: 60px 20px;
+            }
+
+            header h1 {
+                font-size: 1.6rem;
+            }
+
+            .section-title {
+                font-size: 1.3rem;
+            }
+
+            .service-card {
+                padding: 25px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container">
+        <h1>AI導入・業務改善支援</h1>
+        <p>「AIを入れること」ではなく「業務時間・コストをどれだけ減らすか」を基準に、現場で使えるAI活用を設計します。</p>
+    </div>
+</header>
+
+<main class="container">
+
+    <!-- Section 1 -->
+    <section>
+        <h2 class="section-title"><span class="section-number">01</span>生成AI・AI顧問</h2>
+        <div class="service-grid">
+            <div class="service-card">
+                <h3>AI顧問・業務改善支援</h3>
+                <ul>
+                    <li>取引先企業の業務内容をヒアリングし、AI導入による業務改善方針を設計</li>
+                    <li>営業・バックオフィス・管理部門など、部門別にAI活用の優先順位を整理</li>
+                    <li>「業務時間・人件費をどれだけ減らすか」を基準とした設計</li>
+                    <li>月次定例ミーティングとチャット対応による継続的な改善支援</li>
+                </ul>
+            </div>
+            <div class="service-card">
+                <h3>業務ワークフロー自動化</h3>
+                <ul>
+                    <li>受発注・請求・報告・確認作業などの定型業務をワークフロー化</li>
+                    <li>ワークフロー構築ツール（jinba、n8n 等）を用いた業務自動化</li>
+                    <li>人が介在していた確認・転記作業を<span class="highlight">最大90％程度まで削減</span></li>
+                    <li>Slack・メール・Google Workspaceなど既存ツールと連携した設計</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <!-- Section 2 -->
+    <section>
+        <h2 class="section-title"><span class="section-number">02</span>AIシステム・内製開発支援</h2>
+        <div class="service-grid">
+            <div class="service-card">
+                <h3>AIを組み込んだ業務システム設計</h3>
+                <ul>
+                    <li>既存の業務システムにAI機能を追加する要件定義</li>
+                    <li>会計・受発注・顧客管理などの業務システムへのAI組み込み設計</li>
+                    <li>「現場が使えるかどうか」を重視した画面・操作設計の整理</li>
+                    <li>外注開発を前提とした仕様書作成および技術的なレビュー</li>
+                </ul>
+            </div>
+            <div class="service-card">
+                <h3>内製開発サポート</h3>
+                <ul>
+                    <li>Claude Codeなどの生成AIを活用した内製開発の支援</li>
+                    <li>非エンジニアでも修正・改善できる開発体制づくりのサポート</li>
+                    <li>AIを使ったコード生成・修正・テストの実務的な使い方を指導</li>
+                    <li>開発会社に丸投げしないための<span class="highlight">「社内に残る知識」</span>の整理</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <!-- Section 3 -->
+    <section>
+        <h2 class="section-title"><span class="section-number">03</span>AI研修・人材育成</h2>
+        <div class="service-grid">
+            <div class="service-card">
+                <h3>AI研修の設計・制作</h3>
+                <ul>
+                    <li><span class="highlight">リスキリング助成金対応</span>のAI研修カリキュラム設計</li>
+                    <li>初心者向けから業務活用レベルまで段階的に構成</li>
+                    <li>「触って終わり」ではなく「業務で使える」内容に特化</li>
+                </ul>
+            </div>
+            <div class="service-card">
+                <h3>AI研修動画の半自動制作</h3>
+                <ul>
+                    <li>台本作成・スライド制作・音声生成をAIで半自動化</li>
+                    <li>人手を最小限に抑えた研修動画制作フローを構築</li>
+                    <li>研修会社・企業向けのオリジナル研修動画制作にも対応</li>
+                    <li>助成金申請要件を満たす構成での動画設計</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <!-- Section 4 -->
+    <section>
+        <h2 class="section-title"><span class="section-number">04</span>補助金・助成金活用支援</h2>
+        <div class="service-grid">
+            <div class="service-card">
+                <h3>AI導入補助金対応</h3>
+                <ul>
+                    <li>AI導入補助金を前提としたシステム構成の設計</li>
+                    <li>補助金対象になりやすい機能・要件の整理</li>
+                    <li>「補助金ありき」ではなく、<span class="highlight">事業として成立する設計</span>を重視</li>
+                    <li>開発内容と補助金要件の整合性チェック</li>
+                </ul>
+            </div>
+            <div class="service-card">
+                <h3>リスキリング助成金対応</h3>
+                <ul>
+                    <li>リスキリング助成金を活用したAI研修の企画設計</li>
+                    <li>社労士と連携した申請フロー前提の研修内容整理</li>
+                    <li>研修内容と実業務の紐づけ設計</li>
+                    <li>助成金終了後も<span class="highlight">社内にAI活用が残る設計</span></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <!-- Section 5 -->
+    <section>
+        <h2 class="section-title"><span class="section-number">05</span>要件定義・上流工程支援</h2>
+        <div class="service-grid">
+            <div class="service-card">
+                <h3>要件定義・企画整理</h3>
+                <ul>
+                    <li>AIを使う前提での業務整理・課題整理</li>
+                    <li>「やりたいこと」を「実装できる要件」に落とし込む支援</li>
+                    <li>開発会社にそのまま渡せる要件定義書の作成</li>
+                    <li>不要な機能を削ぎ落とし、コストを抑える設計</li>
+                </ul>
+            </div>
+            <div class="service-card">
+                <h3>ベンダーコントロール支援</h3>
+                <ul>
+                    <li>開発会社との技術的な会話の橋渡し</li>
+                    <li>見積内容が妥当かどうかのチェック</li>
+                    <li><span class="highlight">「言われるがまま開発」を防ぐ</span>ための第三者視点での支援</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <!-- Section 6 -->
+    <section>
+        <h2 class="section-title"><span class="section-number">06</span>実務寄りAI活用ノウハウ</h2>
+        <div class="service-grid">
+            <div class="service-card">
+                <h3>現場業務への落とし込み</h3>
+                <ul>
+                    <li>営業文書・提案書・報告書作成のAI活用</li>
+                    <li>社内ナレッジの整理とAI検索化</li>
+                    <li>毎日の業務に自然に溶け込むAI活用設計</li>
+                    <li><span class="highlight">「結局使われないAI」にならない</span>ための運用設計</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <p>&copy; 2025 AI導入・業務改善支援</p>
+</footer>
+
+</body>
+</html>
